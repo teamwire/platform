@@ -1,3 +1,3 @@
-# Teamwire Platform
+# Discontinued
 
-The Ansible platform sources to deploy Teamwire
+This repository is discontinued.
